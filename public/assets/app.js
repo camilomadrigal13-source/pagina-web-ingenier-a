@@ -132,7 +132,7 @@
     $$("input[required],select[required],textarea[required]", form).forEach(function (el) {
       var t = "", v = (el.value || "").trim();
       if (el.type === "checkbox") { if (!el.checked) t = "Necesitamos tu autorización para responderte."; }
-      else if (!v) t = "Completa este campo.";
+      else if (!v) t = el.tagName === "SELECT" ? "Elige una opción." : (el.name === "nombre" ? "Escribe tu nombre." : (el.name === "mensaje" ? "Cuéntanos brevemente tu proyecto." : (el.name === "contacto_preferido" ? "Elige cómo prefieres que te contactemos." : "Completa este campo.")));
       else if (el.type === "email" && !re.correo.test(v)) t = "Escribe un correo válido, por ejemplo nombre@empresa.com.";
       else if (el.name === "mensaje" && v.length < 15) t = "Cuéntanos un poco más (mínimo 15 caracteres).";
       msg(el, t);
@@ -142,7 +142,7 @@
     var cor = $("input[name=correo]", form), tel = $("input[name=telefono]", form);
     if (cor) {
       var vc = (cor.value || "").trim(), vt = tel ? (tel.value || "").trim() : "";
-      var tc = vc && !re.correo.test(vc) ? "Escribe un correo válido, por ejemplo nombre@empresa.com." : (!vc && !vt ? "Escribe un correo o un teléfono." : "");
+      var tc = vc && !re.correo.test(vc) ? "Escribe un correo válido, por ejemplo nombre@empresa.com." : (!vc && !vt ? "Con tu correo o tu teléfono basta: escribe uno de los dos." : "");
       msg(cor, tc); if (tc) { nErr++; primero = primero || cor; }
     }
     if (tel && tel.value && !/^[0-9 +()\-]{7,30}$/.test(tel.value.trim())) { msg(tel, "Escribe un teléfono válido."); nErr++; primero = primero || tel; } else if (tel) msg(tel, "");

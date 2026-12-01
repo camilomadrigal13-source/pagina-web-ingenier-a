@@ -1,4 +1,4 @@
-import { esc } from "../lib.mjs";
+import { esc, fechaLarga, telFmt } from "../lib.mjs";
 import { cta, waLink } from "../layout.mjs";
 import { cabecera, ranura, formulario, migaHtml } from "./comun.mjs";
 
@@ -49,7 +49,7 @@ export function proyectos(c, p) {
 <p class="mono filtros-n" id="filtros-n" role="status" aria-live="polite">${p.proyectos.length} ${p.proyectos.length === 1 ? "proyecto" : "proyectos"}</p>
 <ul class="proy" id="proy">${p.proyectos.map((x) => `<li class="proy-i" data-cat="${x.categorias.join(" ")}">
   <button type="button" class="proy-b" data-abrir="${esc(x.id)}" aria-haspopup="dialog">
-    ${ranura(x.nombre, x.imagenes[0] || "", c, 4, 3, false)}
+    ${ranura(x.nombre, x.imagenes[0] || "", c, 4, 3, false, (x.alts || [])[0] || "")}
     <span class="proy-m"><span class="mono proy-c">${x.categorias.map((k) => esc(nom[k])).join(" · ")}</span><span class="proy-n">${esc(x.nombre)}</span>${x.ilustrativo ? "" : `<span class="mono proy-l">${esc(x.ubicacion)}</span>`}<span class="proy-ver mono" aria-hidden="true">Ver proyecto →</span>${x.ilustrativo ? `<span class="etq-ilus mono">Caso ilustrativo</span>` : ""}</span>
   </button></li>`).join("")}</ul>
 </div></section>
@@ -113,7 +113,7 @@ export function privacidad(c) {
   const wa = waLink(c);
   const canal = c.contacto.correo
     ? `el correo <a href="mailto:${esc(c.contacto.correo)}">${esc(c.contacto.correo)}</a>${wa ? ` o por <a href="${esc(wa)}" rel="noopener" target="_blank">WhatsApp</a>` : ""}`
-    : wa ? `<a href="${esc(wa)}" rel="noopener" target="_blank">WhatsApp</a> (+${esc(c.waNumero)})` : "el formulario de <a href=\"/contacto/\">contacto</a>";
+    : wa ? `<a href="${esc(wa)}" rel="noopener" target="_blank">WhatsApp</a>: ${esc(telFmt(c.waNumero))}` : "el formulario de <a href=\"/contacto/\">contacto</a>";
   const ident = [l.razon_social || c.nombre, l.documento ? `identificación ${esc(l.documento)}` : "", l.direccion ? esc(l.direccion) : `${esc(c.ubicacion.municipio)}, ${esc(c.ubicacion.departamento)}, ${esc(c.ubicacion.pais)}`].filter(Boolean).join(", ");
   const pend = (t) => (c.modo_prototipo ? ` <span class="pend">[${t}]</span>` : "");
   return `${cabecera("Privacidad", "Política de tratamiento de datos personales.", "Cómo recibimos, usamos y protegemos los datos que nos envías.")}
@@ -145,7 +145,7 @@ ${c.modo_prototipo ? `<aside class="aviso" role="note"><p class="mono aviso-t">B
 <h2 class="h3">9. Cookies y analítica</h2>
 <p>Este sitio no usa cookies de seguimiento ni de publicidad, y no tiene analítica. Guarda en tu navegador, sin enviarla a ningún servidor, solo tu preferencia de tema claro u oscuro.${c.turnstile ? " En las páginas con formulario se carga el control antibots Turnstile de Cloudflare, que puede usar tecnologías propias (como identificadores del navegador y la dirección IP) para verificar que eres una persona." : ""}</p>
 <h2 class="h3">10. Vigencia y cambios</h2>
-<p>Esta política rige desde su publicación. Si la modificamos de manera sustancial, lo informaremos en este sitio. Última actualización: ${new Date().toISOString().slice(0, 10)}.</p>
+<p>Esta política rige desde su publicación. Si la modificamos de manera sustancial, lo informaremos en este sitio. Última actualización: ${fechaLarga()}.</p>
 </div></section>`;
 }
 
@@ -161,6 +161,7 @@ export function proyecto(c, x, pr) {
   return `${cabecera(x.categorias.map((k) => nom[k]).join(" · "), x.nombre, x.ubicacion, [{ nombre: "Inicio", ruta: "/" }, { nombre: "Proyectos", ruta: "/proyectos/" }, { nombre: x.nombre }])}
 <section class="sec sec-top"><div class="wrap prosa-ancha">
   <p class="lead">${esc(x.descripcion)}</p>
+  ${x.ilustrativo ? "" : `<p class="nota-sm">Las normas y los requisitos aplicables a cada obra son los que regían en su fecha.</p>`}
   <dl class="modal-d"><div><dt>Alcance</dt><dd>${x.alcance.map(esc).join(" · ")}</dd></div><div><dt>Resultado</dt><dd>${esc(x.resultados || "")}</dd></div></dl>
   ${x.imagenes.length ? `<div class="modal-g proy-galeria">${x.imagenes.map((im, i) => ranura(`${x.nombre}, fotografía ${i + 1}`, im, c, 4, 3, false, (x.alts || [])[i] || "")).join("")}</div>` : ""}
   ${x.credito ? `<p class="nota-sm credito">${esc(x.credito)}</p>` : ""}
@@ -196,6 +197,6 @@ ${c.modo_prototipo ? `<aside class="aviso" role="note"><p class="mono aviso-t">B
 <h2 class="h3">9. Ley aplicable</h2>
 <p>Estos términos se rigen por las leyes de Colombia, y cualquier diferencia se resolverá ante las autoridades competentes del país.</p>
 <h2 class="h3">10. Cambios</h2>
-<p>Podemos actualizar estos términos. La versión vigente es la publicada en esta página. Última actualización: ${new Date().toISOString().slice(0, 10)}.</p>
+<p>Podemos actualizar estos términos. La versión vigente es la publicada en esta página. Última actualización: ${fechaLarga()}.</p>
 </div></section>`;
 }

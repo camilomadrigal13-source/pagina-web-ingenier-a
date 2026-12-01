@@ -1,4 +1,4 @@
-import { esc } from "../lib.mjs";
+import { esc, bajar } from "../lib.mjs";
 import { expediente } from "../svg.mjs";
 import { cta } from "../layout.mjs";
 import { cabecera, migaHtml } from "./comun.mjs";
@@ -13,7 +13,7 @@ ${s.unidades.map((u) => `<li class="unidad u-${u.id}"><a class="unidad-a" href="
 </ol>
 <p class="nota-pie">Cada servicio se puede contratar de forma independiente. <a href="/cotizador/">Cuéntanos qué necesitas</a> y armamos la propuesta.</p></div></section>
 <section class="sec sec-alt"><div class="wrap">
-  <div class="sec-cab"><p class="eyebrow">${esc(G.indice_titulo)}</p><h2 class="h2">Temas que resolvemos a diario.</h2></div>
+  <div class="sec-cab"><p class="eyebrow">${esc(G.indice_titulo)}</p><h2 class="h2">Guías según tu caso.</h2></div>
   <ul class="temas">${G.guias.map((g) => `<li><a href="/${g.slug}/"><span class="temas-t">${esc(g.corto)}</span><span class="temas-d">${esc(g.seo.descripcion)}</span><span aria-hidden="true">→</span></a></li>`).join("")}<li><a href="/preguntas/"><span class="temas-t">Preguntas frecuentes</span><span class="temas-d">Cómo cotizamos, dónde trabajamos y qué puedes contratar por separado.</span><span aria-hidden="true">→</span></a></li></ul>
 </div></section>
 ${cta(c, "¿No sabes por dónde empezar?", "Cuéntanos tu situación y te decimos qué servicios hacen falta y cuáles no.")}`;
@@ -40,5 +40,5 @@ ${u.nota ? `<aside class="aviso" role="note"><p class="mono aviso-t">Alcance</p>
 </div></section>
 <section class="sec sec-alt"><div class="wrap"><h2 class="h3">Otras unidades</h2>
 <ul class="otras">${otras.map((o) => `<li><a href="/servicios/${o.slug}/"><span class="mono">${o.id}</span> ${esc(o.nombre)}</a></li>`).join("")}</ul></div></section>
-${cta(c, `¿Necesitas algo de ${u.corto.toLowerCase()}?`, "Cuéntanos el proyecto y te respondemos con una propuesta personalizada.", `?u=${u.id}`)}`;
+${cta(c, `¿Necesitas algo de ${bajar(u.corto)}?`, "Cuéntanos el proyecto y te respondemos con una propuesta personalizada.", `?u=${u.id}`)}`;
 }

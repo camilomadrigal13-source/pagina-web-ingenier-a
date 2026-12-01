@@ -5,6 +5,10 @@ import { fileURLToPath } from "node:url";
 
 export const RAIZ = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const leer = (rel) => JSON.parse(readFileSync(join(RAIZ, rel), "utf8"));
+/** Primera letra en minúscula, salvo que el texto empiece con una sigla (BIM). */
+export const bajar = (s = "") => (/^[A-ZÁÉÍÓÚÑ]{2,}/.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1));
+export const fechaLarga = (d = new Date()) => d.toLocaleDateString("es-CO", { day: "numeric", month: "long", year: "numeric", timeZone: "America/Bogota" });
+export const telFmt = (n = "") => (/^57\d{10}$/.test(n) ? `+57 ${n.slice(2, 5)} ${n.slice(5, 8)} ${n.slice(8)}` : `+${n}`);
 export const existe = (rel) => existsSync(join(RAIZ, rel));
 
 export const esc = (s = "") =>

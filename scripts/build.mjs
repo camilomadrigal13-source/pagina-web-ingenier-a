@@ -1,7 +1,7 @@
 // Generador estático sin dependencias: lee site.config.json y contenido/*.json y escribe dist/.
 import { mkdirSync, writeFileSync, cpSync, rmSync } from "node:fs";
 import { join } from "node:path";
-import { RAIZ, leer, cargarConfig, pendientes } from "../src/lib.mjs";
+import { RAIZ, leer, cargarConfig, pendientes, bajar } from "../src/lib.mjs";
 import { pagina } from "../src/layout.mjs";
 import { home } from "../src/pages/home.mjs";
 import { indice, unidad } from "../src/pages/servicios.mjs";
@@ -49,10 +49,10 @@ function emitir(ruta, opts, archivo) {
 
 emitir("/", { titulo: H.seo.titulo, descripcion: H.seo.descripcion, cuerpo: home(c, H, S, G, PR), home: true, bodyClass: "pg-home" });
 emitir("/nosotros/", { titulo: N.seo.titulo, descripcion: N.seo.descripcion, cuerpo: nosotros(c, N, PR), migas: [{ nombre: "Nosotros", ruta: "/nosotros/" }] });
-emitir("/servicios/", { titulo: "Servicios de ingeniería, arquitectura y construcción", descripcion: "Ingeniería civil y arquitectura, BIM, construcción y gestión de proyectos, y gestión documental. Contrata cada servicio por separado o todos juntos.", cuerpo: indice(c, S, G), migas: [{ nombre: "Servicios", ruta: "/servicios/" }] });
+emitir("/servicios/", { titulo: "Servicios de ingeniería, arquitectura y obra", descripcion: "Ingeniería civil y arquitectura, BIM, construcción y gestión de proyectos, y gestión documental. Contrata cada servicio por separado o todos juntos.", cuerpo: indice(c, S, G), migas: [{ nombre: "Servicios", ruta: "/servicios/" }] });
 for (const u of unidades) {
   emitir(`/servicios/${u.slug}/`, {
-    titulo: u.seo.titulo, descripcion: u.seo.descripcion, cuerpo: unidad(c, S, u), bodyClass: `u-pg u-${u.id}`, waTexto: `Hola, me interesa el servicio de ${u.corto.toLowerCase()}.`,
+    titulo: u.seo.titulo, descripcion: u.seo.descripcion, cuerpo: unidad(c, S, u), bodyClass: `u-pg u-${u.id}`, waTexto: `Hola, me interesa el servicio de ${bajar(u.corto)}.`,
     extraLd: [{ "@context": "https://schema.org", "@type": "Service", name: u.nombre, description: u.resumen, serviceType: u.corto, provider: { "@id": `${c.url}/#organizacion` }, areaServed: [{ "@type": "AdministrativeArea", name: "Valle de Aburrá" }, { "@type": "AdministrativeArea", name: "Antioquia" }] }],
     migas: [{ nombre: "Servicios", ruta: "/servicios/" }, { nombre: u.corto, ruta: `/servicios/${u.slug}/` }]
   });
@@ -62,7 +62,7 @@ if (c.mostrarProyectos) emitir("/proyectos/", { titulo: PR.seo.titulo, descripci
 for (const x of PR.proyectos.filter((y) => !y.ilustrativo)) {
   const anio = anioDe(x);
   emitir(`/proyectos/${x.id}/`, {
-    titulo: `${x.nombre}: proyecto en ${x.ubicacion.split(" · ")[0]}`, descripcion: x.descripcion.slice(0, 155), cuerpo: proyecto(c, x, PR),
+    titulo: ((n, l) => [`${n}: proyecto en ${l}`, `${n}: proyecto en ${l.split(", ").pop()}`, n].find((t) => t.length <= 47) || n)(x.nombre.replace(/\s*\(.*\)/, ""), x.ubicacion.split(" · ")[0]), descripcion: x.descripcion.slice(0, 155), cuerpo: proyecto(c, x, PR),
     migas: [{ nombre: "Proyectos", ruta: "/proyectos/" }, { nombre: x.nombre, ruta: `/proyectos/${x.id}/` }],
     imagen: x.imagenes[0] || "", waTexto: waProyecto(x),
     extraLd: [{ "@context": "https://schema.org", "@type": "CreativeWork", name: x.nombre, description: x.descripcion, locationCreated: { "@type": "Place", name: x.ubicacion.split(" · ")[0] }, ...(anio ? { dateCreated: anio } : {}), creator: { "@id": `${c.url}/#organizacion` }, image: x.imagenes.map((im) => `${c.url}${im}`) }]

@@ -1,5 +1,5 @@
 // Guías por tema (páginas pensadas para quien busca un servicio concreto) y preguntas frecuentes.
-import { esc } from "../lib.mjs";
+import { esc, bajar } from "../lib.mjs";
 import { cta } from "../layout.mjs";
 import { cabecera, migaHtml } from "./comun.mjs";
 
@@ -11,7 +11,7 @@ export const faqLd = (items) => ({
 });
 
 export function guia(c, G, g, servicios) {
-  const wt = `Hola, vi su guía sobre ${g.corto.toLowerCase()} y quiero que revisen mi caso.`;
+  const wt = `Hola, vi su guía sobre ${bajar(g.corto)} y quiero que revisen mi caso.`;
   const u = servicios.find((s) => s.id === g.unidad);
   const otras = G.guias.filter((x) => x.slug !== g.slug);
   return `${cabecera("Guía", g.titulo, g.lead, [{ nombre: "Inicio", ruta: "/" }, { nombre: "Servicios", ruta: "/servicios/" }, { nombre: g.corto }])}

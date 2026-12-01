@@ -1,6 +1,6 @@
 {
   "seo": {
-    "titulo": "Ingeniería, arquitectura y construcción en Medellín",
+    "titulo": "Ingeniería, arquitectura y obra en Medellín",
     "descripcion": "Firma de Medellín: diseño estructural y arquitectónico, BIM, construcción, gestión de proyectos y gestión documental. Vamos a cualquier lugar del país."
   },
   "eyebrow": "Valle de Aburrá · Antioquia · Colombia",
@@ -37,12 +37,12 @@
       "texto": "El alcance se define con cada cliente. No vendemos paquetes cerrados."
     },
     {
-      "titulo": "Recursos bien usados",
+      "titulo": "Costo y plazo comparados",
       "texto": "Evaluamos alternativas de costo y tiempo antes de definir."
     },
     {
-      "titulo": "Tecnología con propósito",
-      "texto": "BIM y automatización donde reducen errores y tiempo."
+      "titulo": "BIM y automatización",
+      "texto": "Las usamos donde reducen errores y tiempo."
     }
   ],
   "tec_titulo": "Tecnología aplicada a la ingeniería",

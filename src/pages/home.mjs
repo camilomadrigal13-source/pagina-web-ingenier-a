@@ -21,7 +21,7 @@ export function home(c, h, servicios, G, pr = null) {
     <p class="lead">${esc(h.hero_texto)}</p>
     <div class="hero-cta">
       <a class="btn" href="/cotizador/">Solicitar cotización</a>
-      <a class="btn btn-borde" href="/servicios/">Explorar servicios</a>
+      ${waLink(c, "Hola, quiero información sobre sus servicios.") ? `<a class="btn btn-borde" href="${esc(waLink(c, "Hola, quiero información sobre sus servicios."))}" target="_blank" rel="noopener">Escribir por WhatsApp</a>` : `<a class="btn btn-borde" href="/servicios/">Ver servicios</a>`}
     </div>
     <ul class="hero-notas mono">${h.hero_notas.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>
   </div>
@@ -50,12 +50,12 @@ export function home(c, h, servicios, G, pr = null) {
 
 ${reales.length && c.mostrarProyectos !== false ? `<section class="sec"><div class="wrap">
   <div class="sec-cab"><p class="eyebrow">${esc(h.obras_eyebrow)}</p><h2 class="h2">${esc(h.obras_titulo)}</h2><p class="lead">${esc(h.obras_texto)}</p></div>
-  <ul class="obras">${reales.slice(0, 4).map((x) => `<li><a href="/proyectos/">${ranura(x.nombre, x.imagenes[0], c, 4, 3, false)}<span class="obras-t"><strong>${esc(x.nombre)}</strong><span class="mono">${esc(x.ubicacion)}</span></span></a></li>`).join("")}</ul>
+  <ul class="obras">${reales.slice(0, 4).map((x) => `<li><a href="/proyectos/">${ranura(x.nombre, x.imagenes[0], c, 4, 3, false, (x.alts || [])[0] || "")}<span class="obras-t"><strong>${esc(x.nombre)}</strong><span class="mono">${esc(x.ubicacion)}</span></span></a></li>`).join("")}</ul>
   <p class="nota-pie"><a class="enlace" href="/proyectos/">${esc(h.obras_enlace)}</a></p>
 </div></section>` : ""}
 
 <section class="sec"><div class="wrap">
-  <div class="sec-cab"><p class="eyebrow">${esc(G.indice_titulo)}</p><h2 class="h2">Temas que resolvemos a diario.</h2></div>
+  <div class="sec-cab"><p class="eyebrow">${esc(G.indice_titulo)}</p><h2 class="h2">Guías según tu caso.</h2></div>
   <ul class="temas">${G.guias.map((g) => `<li><a href="/${g.slug}/"><span class="temas-t">${esc(g.corto)}</span><span class="temas-d">${esc(g.seo.descripcion)}</span><span aria-hidden="true">→</span></a></li>`).join("")}<li><a href="/preguntas/"><span class="temas-t">Preguntas frecuentes</span><span class="temas-d">Cómo cotizamos, dónde trabajamos y qué puedes contratar por separado.</span><span aria-hidden="true">→</span></a></li></ul>
 </div></section>
 

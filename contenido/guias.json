@@ -8,18 +8,18 @@
       "corto": "Reforzamiento estructural",
       "seo": {
         "titulo": "Reforzamiento estructural en Medellín",
-        "descripcion": "Evaluamos edificaciones existentes y proponemos su reforzamiento estructural en Medellín, Sabaneta, Envigado, Itagüí y toda el área metropolitana, y vamos a cualquier lugar de Antioquia y del país.",
+        "descripcion": "Evaluamos edificaciones existentes y proponemos su reforzamiento estructural en Medellín y toda el área metropolitana.",
         "meta": "Evaluamos y reforzamos edificaciones existentes en Medellín y el Valle de Aburrá: diagnóstico, alternativas, diseño y planos."
       },
       "titulo": "Reforzamiento estructural de edificaciones existentes",
-      "lead": "Si tienes una casa, un edificio o una bodega que va a cambiar de uso, crecer, o que simplemente te genera dudas, el primer paso es entender cómo está y qué necesita.",
+      "lead": "Si tienes una casa, un edificio o una bodega que va a cambiar de uso, crecer o que simplemente te genere dudas, el primer paso es entender cómo está y qué necesita.",
       "secciones": [
         {
           "h": "Cuándo conviene evaluar una estructura",
           "lista": [
             "Vas a ampliar, subir pisos o cambiar el uso de la edificación.",
             "Hay fisuras, deformaciones, humedad en el concreto o corrosión del acero.",
-            "La construcción es anterior a las normas sismo resistentes actuales o se hizo sin diseño estructural.",
+            "La construcción es anterior a las normas sismorresistentes actuales o se hizo sin diseño estructural.",
             "Vas a comprar un inmueble y quieres saber qué estás comprando.",
             "Una entidad, aseguradora o curaduría pide un concepto técnico."
           ]
@@ -83,7 +83,7 @@
             "Fotos de los daños y de la edificación completa.",
             "Planos, memorias o licencias, si existen. Si no, no hay problema: se hace un levantamiento.",
             "Historia de la edificación: año aproximado, reformas, cambios de uso y antecedentes de daños.",
-            "Lo que quieres hacer después: ampliar, cambiar el uso, vender o solo estar tranquilo."
+            "Lo que quieres hacer después: ampliar, cambiar el uso, vender o simplemente tener tranquilidad."
           ]
         },
         {
@@ -105,7 +105,7 @@
           "r": "Depende del tamaño, el estado y la información disponible. Por eso no publicamos precios fijos: cuéntanos tu caso y te enviamos una propuesta."
         }
       ],
-      "resumen": "El reforzamiento estructural mejora el comportamiento de una edificación existente. Empieza con una evaluación que dice cómo está la estructura y qué necesita; solo si hace falta, se diseña la intervención. En Medellín y el Valle de Aburrá lo hacemos en cuatro pasos: levantamiento, diagnóstico, alternativas y diseño."
+      "resumen": "El reforzamiento estructural mejora el comportamiento de una edificación existente. Empieza con una evaluación que dice cómo está la estructura y qué necesita; solo si hace falta, se diseña la intervención. En Medellín y el Valle de Aburrá lo hacemos en cinco pasos: levantamiento, diagnóstico, alternativas, diseño y acompañamiento."
     },
     {
       "slug": "vulnerabilidad-sismica-nsr-10",
@@ -113,7 +113,7 @@
       "corto": "Vulnerabilidad sísmica",
       "seo": {
         "titulo": "Vulnerabilidad sísmica (NSR-10) en Medellín",
-        "descripcion": "Qué es un estudio de vulnerabilidad sísmica, cuándo se necesita y qué incluye según la NSR-10. Estamos en Medellín, atendemos Sabaneta y toda el área metropolitana, y vamos a cualquier lugar de Antioquia y del país.",
+        "descripcion": "Qué es un estudio de vulnerabilidad sísmica, cuándo se necesita y qué incluye según la NSR-10.",
         "meta": "Qué es un estudio de vulnerabilidad sísmica, cuándo se necesita y qué incluye según la NSR-10. Atendemos Medellín y Antioquia."
       },
       "titulo": "Estudio de vulnerabilidad sísmica",
@@ -124,7 +124,7 @@
           "lista": [
             "Saber si la edificación cumple, o qué tan lejos está, de lo que hoy pide el reglamento.",
             "Priorizar qué intervenir primero cuando el presupuesto es limitado.",
-            "Tener un soporte técnico para decidir sobre reforzar, adecuar o cambiar de uso.",
+            "Tener un soporte técnico para decidir si reforzar, adecuar o cambiar de uso.",
             "Responder a requerimientos de entidades, propietarios o aseguradoras que lo exijan."
           ]
         },
@@ -173,7 +173,7 @@
         },
         {
           "h": "Qué debes saber antes de contratarlo",
-          "p": "El resultado depende de la calidad de la información. Si no hay planos, se reconstruyen con un levantamiento, y eso puede ampliar el alcance. Un estudio no vuelve sismo resistente a una edificación: dice qué tan lejos está y qué se necesita para acercarla. Las normas y sus versiones se confirman con el ingeniero antes de empezar."
+          "p": "El resultado depende de la calidad de la información. Si no hay planos, se reconstruyen con un levantamiento, y eso puede ampliar el alcance. Un estudio no vuelve sismorresistente a una edificación: dice qué tan lejos está y qué se necesita para acercarla. Las normas y sus versiones se confirman con el ingeniero antes de empezar."
         }
       ],
       "faq": [
@@ -190,15 +190,15 @@
           "r": "Sí, es parte de nuestros servicios: del diagnóstico al diseño y los planos, o solo la etapa que necesites."
         }
       ],
-      "resumen": "Un estudio de vulnerabilidad sísmica estima cómo se comportaría una edificación existente frente a un sismo y qué se debe hacer para mejorarla. En Colombia la referencia es la NSR-10, cuyo Título A.10 trata la evaluación e intervención de edificaciones existentes."
+      "resumen": "En Colombia la referencia es la NSR-10, cuyo Título A.10 trata la evaluación e intervención de edificaciones existentes. El resultado es un informe con lo encontrado y las alternativas de intervención."
     },
     {
       "slug": "diseno-estructural-medellin",
       "unidad": "A",
       "corto": "Diseño estructural",
       "seo": {
-        "titulo": "Diseño estructural y arquitectónico en Medellín",
-        "descripcion": "Diseño estructural, cimentaciones y diseño arquitectónico para casas, edificios y obras comerciales en Medellín, Sabaneta y toda el área metropolitana, y en cualquier lugar de Antioquia y del país.",
+        "titulo": "Diseño estructural de edificios en Medellín",
+        "descripcion": "Diseño estructural, cimentaciones y diseño arquitectónico para casas, edificios y obras comerciales.",
         "meta": "Diseño estructural, cimentaciones y arquitectura para casas, edificios y obras comerciales en Medellín y el área metropolitana."
       },
       "titulo": "Diseño estructural y arquitectónico para edificaciones nuevas",
@@ -215,7 +215,7 @@
         },
         {
           "h": "Por qué juntar arquitectura y estructura",
-          "p": "Las decisiones de forma, luces, altura y uso cambian la estructura, y la estructura cambia el costo. Cuando se piensan juntas desde el principio, se evitan rediseños y sobrecostos. Si ya tienes arquitecto o ingeniero, podemos entrar solo en la parte que necesites y coordinar con tu equipo."
+          "p": "Las decisiones de forma, luces, altura y uso cambian la estructura, y la estructura cambia el costo. Cuando se piensan juntas desde el principio, se reduce el riesgo de rediseños y sobrecostos. Si ya tienes arquitecto o ingeniero, podemos entrar solo en la parte que necesites y coordinar con tu equipo."
         },
         {
           "h": "Cómo es el proceso",
@@ -258,7 +258,7 @@
         {
           "h": "Errores que se evitan con un buen diseño",
           "lista": [
-            "Rediseñar la estructura cuando cambia la arquitectura, y pagar dos veces.",
+            "Rediseñar la estructura cuando cambia la arquitectura y pagar dos veces.",
             "Planos con inconsistencias entre estructura y arquitectura, que aparecen en obra.",
             "Detalles de refuerzo difíciles de armar, que el maestro termina improvisando."
           ]
@@ -278,7 +278,7 @@
           "r": "Sí. Cada servicio se puede contratar por separado."
         }
       ],
-      "resumen": "El diseño estructural define cómo se sostiene un edificio: cimentación, columnas, vigas y placas. Cuando se piensa junto con la arquitectura desde el inicio, se evitan rediseños y sobrecostos. Diseñamos ambas desde Medellín para el área metropolitana y cualquier lugar de Antioquia o del país."
+      "resumen": "El diseño estructural define cómo se sostiene un edificio: cimentación, columnas, vigas y placas. Diseñamos estructura y arquitectura desde Medellín para el área metropolitana y cualquier lugar de Antioquia o del país."
     },
     {
       "slug": "revision-estructural-licencia-construccion",
@@ -286,7 +286,7 @@
       "corto": "Revisión y licencia",
       "seo": {
         "titulo": "Revisión estructural y licencia de construcción",
-        "descripcion": "Revisamos diseños estructurales y preparamos planos y memorias para licencia de construcción en Medellín, Sabaneta y el área metropolitana, y en cualquier lugar de Antioquia y del país.",
+        "descripcion": "Revisamos diseños estructurales y preparamos planos y memorias para la licencia de construcción.",
         "meta": "Revisión de diseños estructurales, planos y memorias para licencia de construcción en Medellín y el área metropolitana."
       },
       "titulo": "Revisión de diseños estructurales y documentos para licencia",
@@ -342,7 +342,7 @@
         },
         {
           "h": "Cuándo conviene pedirla",
-          "p": "Conviene antes de radicar, para evitar devoluciones, y antes de construir, para encontrar los errores cuando todavía es barato corregirlos. En obra, un error de diseño cuesta mucho más que en el papel."
+          "p": "Conviene antes de presentar el proyecto a la curaduría (radicar), para evitar devoluciones, y antes de construir, para encontrar los errores cuando todavía es barato corregirlos. En obra, un error de diseño cuesta mucho más que en el papel."
         }
       ],
       "faq": [
@@ -359,7 +359,7 @@
           "r": "Planos, memorias y estudios disponibles, y una descripción del proyecto. Con eso te decimos qué falta."
         }
       ],
-      "resumen": "Antes de construir, los diseños deben estar completos, coherentes y presentados como los pide la entidad que los revisa. Revisamos diseños estructurales y organizamos planos, memorias y anexos para la licencia de construcción, y confirmamos los requisitos con la curaduría o la oficina de planeación."
+      "resumen": "Revisamos diseños estructurales y organizamos planos, memorias y anexos para la licencia de construcción, y confirmamos los requisitos con la curaduría o la oficina de planeación."
     },
     {
       "slug": "diseno-hoteles-apartahoteles-medellin",
@@ -367,11 +367,11 @@
       "corto": "Diseño de hoteles",
       "seo": {
         "titulo": "Diseño de hoteles y apartahoteles en Medellín",
-        "meta": "Diseño arquitectónico de hoteles y apartahoteles en Medellín: acceso, habitaciones, apartaestudios y zonas comunes. Hemos diseñado hoteles en Laureles–Estadio.",
+        "meta": "Diseño arquitectónico de hoteles y apartahoteles en Medellín: acceso, habitaciones, apartaestudios y zonas comunes.",
         "descripcion": "Diseño arquitectónico de hoteles y apartahoteles en Medellín. Hemos diseñado hoteles en Laureles–Estadio y acompañado su obra."
       },
       "titulo": "Diseño de hoteles y apartahoteles",
-      "resumen": "Un hotel se diseña pensando en el huésped y en la operación: cómo se llega, cómo se circula, cómo se descansa y cómo se atiende. Hemos diseñado hoteles en Laureles–Estadio, en Medellín, como Living Montes y Hotel Medellín Gold, y en el primero acompañamos también la obra.",
+      "resumen": "Un hotel se diseña pensando en el huésped y en la operación: cómo se llega, cómo se circula, cómo se descansa y cómo se atiende. Hemos diseñado hoteles en Laureles–Estadio, en Medellín, como Living Montes y Hotel Medellín Gold, y en Living Montes acompañamos también la obra.",
       "lead": "Un hotel tiene que verse bien, funcionar bien y poder operarse sin sobresaltos. Desde Medellín diseñamos hoteles y apartahoteles pensando en esas tres cosas desde el primer trazo.",
       "secciones": [
         {
@@ -432,7 +432,7 @@
         },
         {
           "h": "Cuándo involucrar a quien construye",
-          "p": "Cuanto antes mejor. Cuando el diseño y la obra se piensan juntos, se detectan los problemas de construcción durante el diseño, y no cuando el hotel ya está en obra."
+          "p": "Cuanto antes, mejor. Cuando el diseño y la obra se piensan juntos, se detectan los problemas de construcción durante el diseño, y no cuando el hotel ya está en obra."
         }
       ],
       "faq": [
@@ -455,8 +455,8 @@
       "unidad": "A",
       "corto": "Copropiedades",
       "seo": {
-        "titulo": "Evaluación estructural para copropiedades en Medellín",
-        "meta": "Evaluación estructural de edificios en propiedad horizontal en Medellín y el Valle de Aburrá: fisuras, humedad, reforzamiento y conceptos para la administración.",
+        "titulo": "Evaluación estructural de copropiedades en Medellín",
+        "meta": "Evaluación estructural de edificios en propiedad horizontal en Medellín: fisuras, humedad, reforzamiento y conceptos para la administración.",
         "descripcion": "Evaluación estructural de edificios en propiedad horizontal en Medellín y el área metropolitana: fisuras, humedad, reforzamiento y conceptos técnicos."
       },
       "titulo": "Evaluación estructural para copropiedades",
@@ -553,7 +553,7 @@
           "h": "Qué hace un ingeniero estructural",
           "lista": [
             "Diseña la estructura de edificaciones nuevas: cimentación, columnas, vigas y placas.",
-            "Revisa diseños hechos por otros, antes de radicar o de construir.",
+            "Revisa diseños hechos por otros, antes de presentar el proyecto a la curaduría (radicar) o de construir.",
             "Evalúa edificaciones existentes: su estado, sus daños y su capacidad.",
             "Diseña reforzamientos cuando una estructura lo necesita.",
             "Acompaña la obra para verificar que se construya como se diseñó."
@@ -610,10 +610,10 @@
         },
         {
           "p": "¿Pueden revisar un diseño que hizo otro ingeniero?",
-          "r": "Sí. Es un servicio habitual, antes de radicar o antes de construir."
+          "r": "Sí. Es un servicio habitual, antes de presentar el proyecto a la curaduría (radicar) o antes de construir."
         }
       ]
     }
   ],
-  "actualizado": "Noviembre de 2026"
+  "actualizado": "noviembre de 2026"
 }

@@ -1,7 +1,7 @@
 {
   "intro": {
     "titulo": "Cuatro unidades. Un solo equipo.",
-    "texto": "Podemos acompañar un proyecto completo, desde la concepción de la idea hasta la entrega material y su documentación. Un proyecto reúne cuatro frentes: el diseño (ingeniería civil y arquitectura), la documentación técnica y BIM, la construcción y gestión, y la gestión documental. Atendemos los cuatro, y cada servicio se contrata por separado."
+    "texto": "Podemos acompañar un proyecto completo, desde la concepción de la idea hasta la entrega de la obra y su documentación. Un proyecto reúne cuatro unidades: el diseño (ingeniería civil y arquitectura), la documentación técnica y BIM, la construcción y gestión, y la gestión documental. Atendemos los cuatro, y cada servicio se contrata por separado."
   },
   "unidades": [
     {
@@ -68,7 +68,7 @@
             "Estudios de vulnerabilidad sísmica",
             "Reforzamiento estructural"
           ],
-          "ofrecemos": "Revisión de edificaciones existentes para establecer su estado, su comportamiento y las causas de sus daños, y definir qué hacer. Si hace falta intervenir, diseñamos el reforzamiento.",
+          "ofrecemos": "Revisión de edificaciones existentes para establecer su estado, su comportamiento y las causas de sus daños (patología), y definir qué hacer. Si hace falta intervenir, diseñamos el reforzamiento.",
           "problema": "Fisuras, cambios de uso, ampliaciones o dudas sobre la seguridad de una edificación que requieren un criterio técnico claro.",
           "entregables": [
             "Informe de diagnóstico",
@@ -96,7 +96,7 @@
             "Anteproyecto",
             "Planos arquitectónicos",
             "Detalles constructivos",
-            "Planos y documentos para la solicitud de licencia, cuando aplique"
+            "Planos y documentos para la solicitud de licencia, cuando corresponda"
           ],
           "para": [
             "Propietarios",
@@ -146,7 +146,7 @@
             "Modelado tridimensional"
           ],
           "ofrecemos": "Modelos de edificaciones y estructuras que sirven para coordinar, cuantificar y comunicar el proyecto.",
-          "problema": "Planos en 2D que no coinciden entre sí y decisiones que se descubren recién en obra.",
+          "problema": "Planos en 2D que no coinciden entre sí y decisiones que se descubren solo en obra.",
           "entregables": [
             "Modelo BIM o 3D",
             "Vistas y cortes",
@@ -189,7 +189,7 @@
             "Cuantificación de materiales",
             "Generación de cartillas"
           ],
-          "ofrecemos": "Convertimos el diseño estructural en detalle constructivo: figurado de refuerzo, despieces, cartillas y cantidades de acero y concreto.",
+          "ofrecemos": "Convertimos el diseño estructural en detalle constructivo: figurado (la forma de cada barra de acero), despieces (la lista de barras por elemento), cartillas y cantidades de acero y concreto.",
           "problema": "Un diseño correcto necesita un detalle claro para que el maestro lo arme sin dudas y el acero se compre sin desperdicio.",
           "entregables": [
             "Planos de despiece",
@@ -200,7 +200,7 @@
           "para": [
             "Ingenieros estructurales",
             "Constructoras",
-            "Ferrallas y talleres de figurado"
+            "Talleres de figurado"
           ],
           "enlace_tecnologia": true
         },
@@ -214,7 +214,7 @@
           "ofrecemos": "Procesos digitales para generar, convertir y ordenar documentos técnicos repetitivos, y estructuras de carpetas y nomenclatura para proyectos.",
           "problema": "Horas perdidas rehaciendo documentos a mano, versiones mezcladas y archivos imposibles de encontrar.",
           "entregables": [
-            "Procesos automatizados a la medida cuando aplique",
+            "Procesos automatizados a la medida cuando corresponda",
             "Archivos convertidos y organizados",
             "Guía de nomenclatura del proyecto"
           ],
@@ -251,7 +251,7 @@
             "Alcance y presupuesto acordados",
             "Cronograma de ejecución",
             "Registro de avance",
-            "Planos de lo construido cuando aplique"
+            "Planos de lo construido cuando corresponda"
           ],
           "para": [
             "Propietarios",
@@ -272,7 +272,7 @@
             "Informes periódicos",
             "Registro de visitas y observaciones",
             "Control de calidad documentado",
-            "Concepto técnico de recibo cuando aplique"
+            "Concepto técnico de recibo cuando corresponda"
           ],
           "para": [
             "Propietarios e inversionistas",

@@ -336,7 +336,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--tec);outline-off
 .pie-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:44px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--sobre-banda) 22%,transparent);opacity:.7}
 @media(max-width:1000px){.pie-grid{grid-template-columns:1fr 1fr 1fr}}
 @media(max-width:860px){.pie-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.pie-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.pie-grid{grid-template-columns:1fr 1fr}.pie-grid>div:first-child{grid-column:1/-1}}
 .wa-flot{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:50;display:inline-flex;gap:8px;align-items:center;background:var(--marca);color:var(--sobre-marca);padding:12px 16px;border-radius:999px;text-decoration:none;font:600 .86rem var(--f-txt);box-shadow:0 6px 20px rgba(0,0,0,.25)}
 @media(max-width:520px){.wa-flot span{display:none}.wa-flot{padding:14px}}
 
@@ -441,3 +441,5 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--tec);outline-off
 .pasos-sol li::before{content:counter(p);position:absolute;left:0;top:0;width:28px;height:28px;border:1px solid var(--tec);border-radius:50%;display:grid;place-items:center;font:500 .8rem var(--f-mono);color:var(--tec)}
 
 .resumen[hidden],#res-info[hidden]{display:none}
+
+.vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

@@ -46,7 +46,7 @@ export function formulario(c, servicios, cot = null, tarifas = null) {
       ${campo("cot-ubic", "Ubicación (opcional)", `<select id="cot-ubic" name="ubicacion">${opciones(cot.ubicaciones, "Selecciona")}</select>`)}
     </div>
     <div class="fila">
-      ${campo("cot-area", "Área aproximada en m² (si aplica)", `<input id="cot-area" name="area_m2" type="number" min="1" max="1000000" step="1" inputmode="numeric">`, "Puedes dejarlo vacío si no aplica.")}
+      ${campo("cot-area", "Área aproximada en m² (si corresponde)", `<input id="cot-area" name="area_m2" type="number" min="1" max="1000000" step="1" inputmode="numeric">`, "Puedes dejarlo vacío si no aplica.")}
       ${campo("cot-nivel", "Nivel de desarrollo del proyecto (opcional)", `<select id="cot-nivel" name="nivel">${opciones(cot.niveles.map((n) => n.texto), "Selecciona")}</select>`)}
     </div>` : "";
   const cotServicios = esCot ? `
@@ -55,7 +55,7 @@ export function formulario(c, servicios, cot = null, tarifas = null) {
       <p class="error" id="cot-servicios-error" role="alert" hidden></p>
     </fieldset>` : "";
   const cotCampos = esCot ? "" : campo("contacto-servicio", "Servicio de interés", `<select id="contacto-servicio" name="servicio" required>${opciones(unidadesOpc, "Selecciona")}</select>`);
-  const msg = campo(`${idf}-msg`, esCot ? "Describe tu proyecto o necesidad" : "Cuéntanos tu proyecto", `<textarea id="${idf}-msg" name="mensaje" rows="5" required minlength="15" maxlength="4000" placeholder="Qué necesitas, dónde, en qué estado está y para cuándo."></textarea>`);
+  const msg = campo(`${idf}-msg`, esCot ? "Describe tu proyecto o necesidad" : "Cuéntanos tu proyecto", `<textarea id="${idf}-msg" name="mensaje" rows="5" required minlength="15" maxlength="4000" placeholder="Qué necesitas, dónde, en qué estado está y para cuándo."></textarea>`, "Evita incluir datos sensibles, de menores o de terceros.");
   const pref = campo(`${idf}-pref`, "¿Cómo prefieres que te contactemos?", `<select id="${idf}-pref" name="contacto_preferido" required>${opciones(esCot ? cot.contacto_preferido : ["Correo electrónico", "WhatsApp", "Llamada"], "Selecciona")}</select>`);
   return `<form class="form" id="form-${idf}" data-form="${idf}" novalidate>
     <input type="hidden" name="origen" value="${idf}">${esCot ? '<input type="hidden" name="estimacion" id="cot-estimacion">' : ""}
@@ -63,7 +63,7 @@ export function formulario(c, servicios, cot = null, tarifas = null) {
     ${esCot
       ? `${paso(1, "Tu proyecto")}${cotProyecto}${paso(2, "Servicios que necesitas")}<p class="ayuda">Marca todos los que apliquen. También puedes pedir uno solo.</p>${cotServicios}${paso(3, "Tus datos")}${bloque1}${paso(4, "Cuéntanos más")}${msg}${pref}`
       : `${bloque1}${cotCampos}${msg}${pref}`}
-    <div class="campo chk-uno"><label class="chk"><input type="checkbox" name="acepto" id="${idf}-acepto" required><span>Autorizo el tratamiento de mis datos para responder esta solicitud, según la <a href="/privacidad/" target="_blank" rel="noopener">política de privacidad</a>.</span></label><p class="error" id="${idf}-acepto-error" role="alert" hidden></p></div>
+    <div class="campo chk-uno"><label class="chk"><input type="checkbox" name="acepto" id="${idf}-acepto" required><span>Autorizo el tratamiento de mis datos para responder esta solicitud, según la <a href="/privacidad/" target="_blank" rel="noopener">política de privacidad<span class="vh"> (se abre en otra pestaña)</span></a>.</span></label><p class="error" id="${idf}-acepto-error" role="alert" hidden></p></div>
     ${c.turnstile ? `<div class="cf-turnstile" data-sitekey="${esc(c.turnstile)}" data-language="es" data-theme="auto"></div>` : ""}
     <div class="form-acc">
       <button class="btn" type="submit"><span class="btn-t">${esCot ? "Enviar solicitud" : "Enviar mensaje"}</span><span class="btn-c" hidden>Enviando…</span></button>
