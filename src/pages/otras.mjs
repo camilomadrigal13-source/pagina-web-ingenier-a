@@ -80,7 +80,7 @@ export function cotizador(c, q, servicios, tarifas) {
       <div class="est-final"><h3 class="est-final-t">${esc(tarifas.final_titulo)}</h3><p>${esc(tarifas.mensaje_final)}</p>
         <div class="est-final-b"><button type="button" class="btn btn-sm" id="est-enviar">${esc(tarifas.boton_final)}</button>${c.waNumero ? `<a class="btn btn-sm btn-borde" href="${esc(waLink(c, "Hola, vi la cotización preliminar y quiero una cotización más ajustada."))}" target="_blank" rel="noopener">Escribir por WhatsApp</a>` : ""}</div></div>
       ${tarifas.verificadas ? "" : `<p class="ejemplo mono">${esc(tarifas.aviso_ejemplo)}</p>`}
-    </div>` : `<ol class="pasos-sol"><li><strong>Nos cuentas tu proyecto.</strong> Marca los servicios y llena lo que sepas; si algo falta, no hay problema.</li><li><strong>Lo revisamos.</strong> Te contactamos por el medio que prefieras para aclarar lo necesario.</li><li><strong>Recibes una propuesta</strong> con alcance, entregables, plazo y valor.</li></ol>
+    </div>` : `<ol class="pasos-sol"><li><strong>Nos cuentas tu proyecto.</strong> Marca los servicios y llena lo que sepas; si algo falta, no hay problema.</li><li><strong>Lo revisamos.</strong> Nos comunicaremos contigo en el menor tiempo posible, por el medio que prefieras.</li><li><strong>Recibes una propuesta</strong> con alcance, entregables, plazo y valor.</li></ol>
     <p class="nota-sm">No publicamos precios: cada proyecto es distinto, y el valor se define con la propuesta.</p>`}
     <dl id="resumen" class="resumen" hidden><dt>Servicios elegidos</dt><dd id="res-serv"></dd></dl>
     <div id="res-info" hidden><h3 class="mini">Información que acelera la propuesta</h3><ul class="lista" id="res-lista"></ul></div>

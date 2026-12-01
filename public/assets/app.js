@@ -199,7 +199,7 @@
       fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(d), signal: ctl.signal })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (r) {
-          if (r.ok) { form.reset(); resumen(); if (typeof estimar === "function") estimar(); estado(form, "ok", "Recibimos tu mensaje", "Te responderemos por el medio que indicaste. Si es urgente, escríbenos por WhatsApp."); }
+          if (r.ok) { form.reset(); resumen(); if (typeof estimar === "function") estimar(); estado(form, "ok", "Recibimos tu mensaje", "Nos comunicaremos contigo en el menor tiempo posible, por el medio que indicaste. Si es urgente, escríbenos por WhatsApp."); }
           else { estado(form, "err", "No pudimos enviar el mensaje", (r.j && r.j.error ? r.j.error + " " : "") + "Inténtalo de nuevo" + (wa ? " o escríbenos por WhatsApp." : ".")); }
         })
         .catch(function () { estado(form, "err", "Sin conexión con el servidor", "Revisa tu conexión e inténtalo de nuevo" + (wa ? ", o escríbenos por WhatsApp." : ".")); })
