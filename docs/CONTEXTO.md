@@ -53,6 +53,15 @@ Hecho: página de términos de uso en borrador, proveedores nombrados en la pol�
 Pendiente y solo lo decide un abogado: aprobar política y términos (se quita «Borrador» después), registro de bases de datos ante la SIC, servicios que pueden ofrecer hoy, titularidad de diseños de obras anteriores, registro de marca.
 Pendiente de la persona dueña: razón social, NIT, dirección y correo; autorizaciones escritas de dueños de obras; respaldar o suavizar frases como «desde 2007»; fotos propias.
 
+## Decisiones tomadas (diciembre de 2026)
+- Unidad A se llama «Ingeniería civil y arquitectura»; «diseño estructural y arquitectónico» va en el subtítulo y en el título de Google, con «Desde Medellín, para todo el país».
+- Construimos y también supervisamos, pero nunca las dos funciones en el mismo proyecto.
+- Marat y Marat Plus: gerencia técnica del proyecto y revisión de diseños.
+- El cotizador no muestra precios (bandera `mostrar_estimado` en `site.config.json`, apagada). Las tarifas siguen guardadas.
+- Mensaje de respuesta: «nos comunicaremos contigo en el menor tiempo posible», sin plazo numérico.
+- La respuesta automática por correo al cliente queda apagada hasta tener dominio y correo propios de la firma. No enviar desde correos personales. Los mensajes de WhatsApp Business están en `docs/MENSAJES_AUTOMATICOS.md`.
+- Lista de revisión de seis asesores: `docs/REVISION_PARA_APROBAR.docx`.
+
 ## Decisiones abiertas
 - Nombre definitivo (Dimenza / Dimensa / Cota / Trazo) tras la prueba de audio.
 - Titular del hero: A «Diseñamos, construimos y supervisamos tu obra en Medellín.» · B «Ingeniería, arquitectura y obra en Medellín, con un solo equipo detrás.» · C el actual.
