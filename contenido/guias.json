@@ -105,7 +105,7 @@
           "r": "Depende del tamaño, el estado y la información disponible. Por eso no publicamos precios fijos: cuéntanos tu caso y te enviamos una propuesta."
         }
       ],
-      "resumen": "El reforzamiento estructural mejora el comportamiento de una edificación existente. Empieza con una evaluación que dice cómo está la estructura y qué necesita; solo si hace falta, se diseña la intervención. En Medellín y el Valle de Aburrá lo hacemos en cinco pasos: levantamiento, diagnóstico, alternativas, diseño y acompañamiento."
+      "resumen": "El reforzamiento estructural mejora el comportamiento de una edificación existente. Empieza con una evaluación que dice cómo está la estructura y qué necesita; solo si hace falta, se diseña la intervención. Lo hacemos en cinco pasos: levantamiento, diagnóstico, alternativas, diseño y acompañamiento."
     },
     {
       "slug": "vulnerabilidad-sismica-nsr-10",
@@ -278,7 +278,7 @@
           "r": "Sí. Cada servicio se puede contratar por separado."
         }
       ],
-      "resumen": "El diseño estructural define cómo se sostiene un edificio: cimentación, columnas, vigas y placas. Diseñamos estructura y arquitectura desde Medellín para el área metropolitana y cualquier lugar de Antioquia o del país."
+      "resumen": "El diseño estructural define cómo se sostiene un edificio: cimentación, columnas, vigas y placas. Diseñamos estructura y arquitectura para cualquier lugar del país."
     },
     {
       "slug": "revision-estructural-licencia-construccion",
@@ -372,7 +372,7 @@
       },
       "titulo": "Diseño de hoteles y apartahoteles",
       "resumen": "Un hotel se diseña pensando en el huésped y en la operación: cómo se llega, cómo se circula, cómo se descansa y cómo se atiende. Hemos diseñado hoteles en Laureles–Estadio, en Medellín, como Living Montes y Hotel Medellín Gold, y en Living Montes acompañamos también la obra.",
-      "lead": "Un hotel tiene que verse bien, funcionar bien y poder operarse sin sobresaltos. Desde Medellín diseñamos hoteles y apartahoteles pensando en esas tres cosas desde el primer trazo.",
+      "lead": "Un hotel tiene que verse bien, funcionar bien y poder operarse sin sobresaltos. Diseñamos hoteles y apartahoteles pensando en esas tres cosas desde el primer trazo.",
       "secciones": [
         {
           "h": "Qué resolvemos en el diseño",
@@ -545,8 +545,8 @@
         "meta": "Qué hace un ingeniero estructural, cuándo lo necesitas y cómo trabajamos en Medellín y el Valle de Aburrá: diseño, revisión, evaluación y reforzamiento.",
         "descripcion": "Qué hace un ingeniero estructural, cuándo lo necesitas y cómo trabajamos en Medellín y el área metropolitana."
       },
-      "titulo": "Ingeniero estructural en Medellín",
-      "resumen": "Un ingeniero estructural diseña, revisa y evalúa cómo se sostiene una edificación. Lo necesitas para construir con seguridad, para saber en qué estado está una estructura existente o para decidir si conviene reforzarla. Trabajamos en Medellín, el Valle de Aburrá y cualquier lugar de Antioquia o del país.",
+      "titulo": "Ingeniero estructural",
+      "resumen": "Un ingeniero estructural diseña, revisa y evalúa cómo se sostiene una edificación. Lo necesitas para construir con seguridad, para saber en qué estado está una estructura existente o para decidir si conviene reforzarla. Trabajamos en cualquier lugar del país.",
       "lead": "Una buena estructura no se ve, pero lo sostiene todo. Aquí te explicamos qué hace un ingeniero estructural, cuándo contratarlo y qué esperar de su trabajo.",
       "secciones": [
         {
@@ -596,7 +596,7 @@
         },
         {
           "h": "Dónde trabajamos",
-          "p": "Estamos en Medellín y atendemos el área metropolitana del Valle de Aburrá. También vamos a otros lugares de Antioquia y del país, y varios servicios se prestan de forma remota."
+          "p": "Atendemos todo el país, y varios servicios se prestan de forma remota."
         }
       ],
       "faq": [

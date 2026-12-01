@@ -74,7 +74,7 @@ test("guías, preguntas frecuentes y privacidad completa: existen, con datos est
     assert.ok(leer("sitemap.xml").includes(`/${r}/`), r);
   }
   const inicio = leer("index.html");
-  assert.ok(inicio.includes("Ingeniería estructural y arquitectura en Medellín"));
+  assert.ok(inicio.includes("Ingeniería civil y arquitectura.") && inicio.includes("en Medellín | Dimenza"));
   assert.ok(!inicio.includes("fonts.googleapis") && !inicio.includes("fonts.gstatic"));
   const p = leer("privacidad/index.html");
   assert.ok(p.includes("hola@ejemplo.co") && p.includes("diez (10) días hábiles") && p.includes("Ley 1581") && !p.includes("por definir") && !p.includes("[razón"));
