@@ -42,12 +42,12 @@ export function formulario(c, servicios, cot = null, tarifas = null) {
     + `<div class="fila">${campo(`${idf}-correo`, "Correo electrónico", `<input id="${idf}-correo" name="correo" type="email" autocomplete="email" maxlength="160" inputmode="email">`, "Con tu correo o tu teléfono basta.")}${campo(`${idf}-tel`, "Teléfono o WhatsApp", `<input id="${idf}-tel" name="telefono" type="tel" autocomplete="tel" maxlength="30" inputmode="tel">`)}</div>`;
   const cotProyecto = esCot ? `
     <div class="fila">
-      ${campo("cot-tipo", "Tipo de proyecto", `<select id="cot-tipo" name="tipo_proyecto" required>${opciones(cot.tipos_proyecto, "Selecciona")}</select>`)}
-      ${campo("cot-ubic", "Ubicación", `<select id="cot-ubic" name="ubicacion" required>${opciones(cot.ubicaciones, "Selecciona")}</select>`)}
+      ${campo("cot-tipo", "Tipo de proyecto (opcional)", `<select id="cot-tipo" name="tipo_proyecto">${opciones(cot.tipos_proyecto, "Selecciona")}</select>`)}
+      ${campo("cot-ubic", "Ubicación (opcional)", `<select id="cot-ubic" name="ubicacion">${opciones(cot.ubicaciones, "Selecciona")}</select>`)}
     </div>
     <div class="fila">
       ${campo("cot-area", "Área aproximada en m² (si aplica)", `<input id="cot-area" name="area_m2" type="number" min="1" max="1000000" step="1" inputmode="numeric">`, "Puedes dejarlo vacío si no aplica.")}
-      ${campo("cot-nivel", "Nivel de desarrollo del proyecto", `<select id="cot-nivel" name="nivel" required>${opciones(cot.niveles.map((n) => n.texto), "Selecciona")}</select>`)}
+      ${campo("cot-nivel", "Nivel de desarrollo del proyecto (opcional)", `<select id="cot-nivel" name="nivel">${opciones(cot.niveles.map((n) => n.texto), "Selecciona")}</select>`)}
     </div>` : "";
   const cotServicios = esCot ? `
     <fieldset class="grupo" id="cot-servicios"><legend class="sr">Servicios que necesitas</legend>

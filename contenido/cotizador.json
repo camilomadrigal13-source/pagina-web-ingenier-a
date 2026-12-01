@@ -4,8 +4,8 @@
     "descripcion": "Cuéntanos tu proyecto y los servicios que necesitas. Te respondemos con una propuesta personalizada."
   },
   "titulo": "Cuéntanos tu proyecto y te enviamos una propuesta.",
-  "intro": "Marca los servicios y obtén una referencia de costo al instante. Luego envía tu solicitud: revisamos tu información y respondemos con una cotización detallada, con alcance, entregables, plazo y valor. Mientras más datos nos des, más precisa será.",
-  "intro_sin_estimado": "Marca los servicios que necesitas y cuéntanos tu proyecto. Revisamos tu información y respondemos con una cotización detallada, con alcance, entregables, plazo y valor. Mientras más datos nos des, más precisa será.",
+  "intro": "Marca los servicios y obtén una referencia de costo al instante. Luego envía tu solicitud: revisamos tu información y respondemos con una cotización detallada, con alcance, entregables, plazo y valor. Cuantos más datos nos des, más ajustada será la propuesta.",
+  "intro_sin_estimado": "Marca los servicios que necesitas y cuéntanos tu proyecto. Revisamos tu información y respondemos con una propuesta detallada, con alcance, entregables, plazo y valor. Cuantos más datos nos des, más ajustada será la propuesta.",
   "tipos_proyecto": [
     "Vivienda unifamiliar",
     "Vivienda multifamiliar o edificio",

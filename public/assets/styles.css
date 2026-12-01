@@ -434,3 +434,10 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--tec);outline-off
 @media(max-width:560px){.casos{grid-template-columns:1fr}}
 
 .nav .nav-cta a.btn{color:var(--sobre-marca);border:1px solid var(--marca);padding:13px 24px;text-align:center}
+
+/* cotizador sin precios: pasos de la solicitud */
+.pasos-sol{counter-reset:p;display:grid;gap:14px;margin:6px 0 16px;padding:0;list-style:none}
+.pasos-sol li{counter-increment:p;position:relative;padding-left:40px;line-height:1.5}
+.pasos-sol li::before{content:counter(p);position:absolute;left:0;top:0;width:28px;height:28px;border:1px solid var(--tec);border-radius:50%;display:grid;place-items:center;font:500 .8rem var(--f-mono);color:var(--tec)}
+
+.resumen[hidden],#res-info[hidden]{display:none}

@@ -65,11 +65,11 @@ ${cta(c, "¿Tu proyecto puede ser el próximo?", "Cuéntanos qué necesitas.")}`
 }
 
 export function cotizador(c, q, servicios, tarifas) {
-  const verEstimado = c.modo_prototipo || tarifas.verificadas;
+  const verEstimado = !!c.mostrar_estimado && (c.modo_prototipo || tarifas.verificadas);
   return `${cabecera("Solicitar cotización", q.titulo, verEstimado ? q.intro : (q.intro_sin_estimado || q.intro))}
 <section class="sec sec-top"><div class="wrap cot">
   <div class="cot-form">${formulario(c, servicios, q, verEstimado ? tarifas : null)}</div>
-  <aside class="cot-res" id="panel-cot" aria-labelledby="res-t"><h2 class="h3" id="res-t">Tu cotización</h2>
+  <aside class="cot-res" id="panel-cot" aria-labelledby="res-t"><h2 class="h3" id="res-t">${verEstimado ? "Tu cotización" : "Tu solicitud"}</h2>
     ${verEstimado ? `<p class="est-vacio nota-sm" id="est-vacio">Marca servicios y completa el área para ver tu estimado.</p>
     <div id="estimado" class="estimado" hidden>
       <p class="est-etq mono">${esc(tarifas.etiqueta)}</p>
@@ -80,7 +80,8 @@ export function cotizador(c, q, servicios, tarifas) {
       <div class="est-final"><h3 class="est-final-t">${esc(tarifas.final_titulo)}</h3><p>${esc(tarifas.mensaje_final)}</p>
         <div class="est-final-b"><button type="button" class="btn btn-sm" id="est-enviar">${esc(tarifas.boton_final)}</button>${c.waNumero ? `<a class="btn btn-sm btn-borde" href="${esc(waLink(c, "Hola, vi la cotización preliminar y quiero una cotización más ajustada."))}" target="_blank" rel="noopener">Escribir por WhatsApp</a>` : ""}</div></div>
       ${tarifas.verificadas ? "" : `<p class="ejemplo mono">${esc(tarifas.aviso_ejemplo)}</p>`}
-    </div>` : `<p class="nota-sm">Cada propuesta se define según alcance, entregables y plazo. Envía tu solicitud y te respondemos con el valor. Cualquier referencia del sitio es preliminar y no vinculante: el valor final se define en la propuesta. Si quieres una cotización más ajustada, escríbenos.</p>`}
+    </div>` : `<ol class="pasos-sol"><li><strong>Nos cuentas tu proyecto.</strong> Marca los servicios y llena lo que sepas; si algo falta, no hay problema.</li><li><strong>Lo revisamos.</strong> Te contactamos por el medio que prefieras para aclarar lo necesario.</li><li><strong>Recibes una propuesta</strong> con alcance, entregables, plazo y valor.</li></ol>
+    <p class="nota-sm">No publicamos precios: cada proyecto es distinto, y el valor se define con la propuesta.</p>`}
     <dl id="resumen" class="resumen" hidden><dt>Servicios elegidos</dt><dd id="res-serv"></dd></dl>
     <div id="res-info" hidden><h3 class="mini">Información que acelera la propuesta</h3><ul class="lista" id="res-lista"></ul></div>
   </aside>
@@ -180,8 +181,8 @@ ${c.modo_prototipo ? `<aside class="aviso" role="note"><p class="mono aviso-t">B
 <p>${ident}.${pend}</p>
 <h2 class="h3">2. Qué es este sitio</h2>
 <p>Es un sitio informativo sobre nuestros servicios. Nada de lo que aparece aquí es una oferta ni un contrato. Los servicios se contratan mediante una propuesta escrita, con alcance, entregables, plazo y valor, aceptada por ambas partes.</p>
-<h2 class="h3">3. Cotizaciones y estimaciones</h2>
-<p>Cualquier valor o referencia que muestre el sitio es orientativo y no vinculante: no constituye una oferta. El valor definitivo se fija en la propuesta formal, cuando conocemos el alcance real. No hay promociones vigentes, salvo que te las comuniquemos por escrito con sus condiciones y su vigencia.</p>
+<h2 class="h3">3. Cotizaciones</h2>
+<p>Este sitio no publica precios. El valor de cada servicio se fija en una propuesta escrita, cuando conocemos el alcance real, y solo obliga a las partes cuando ambas la aceptan. No hay promociones vigentes, salvo que te las comuniquemos por escrito con sus condiciones y su vigencia.</p>
 <h2 class="h3">4. Información técnica</h2>
 <p>Las guías y los textos técnicos son informativos y generales. No reemplazan la evaluación ni el concepto de un profesional competente sobre un caso concreto, y no deben usarse para decidir sobre la seguridad de una edificación. Las decisiones de ingeniería las valida y firma el profesional competente.</p>
 <h2 class="h3">5. Propiedad intelectual</h2>
