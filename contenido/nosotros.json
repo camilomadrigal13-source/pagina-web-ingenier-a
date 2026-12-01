@@ -1,7 +1,7 @@
 {
   "seo": {
     "titulo": "Nosotros: equipo de ingeniería y arquitectura",
-    "descripcion": "Equipo técnico multidisciplinario con sede en Medellín. Llevamos proyectos de la idea a la obra: diseño, revisión, construcción y supervisión."
+    "descripcion": "Equipo técnico multidisciplinario con sede en Medellín. Diseño, revisión, construcción y supervisión, por separado o en conjunto."
   },
   "titulo": "Un equipo técnico que lleva tu proyecto a buen término.",
   "intro": "Somos una firma de Medellín que reúne ingeniería, arquitectura, construcción y gestión de proyectos. Los profesionales de nuestro equipo han diseñado y acompañado hoteles y edificios en Medellín y Sabaneta desde 2007, y en varios los llevaron del diseño a la obra entregada. Por eso diseñamos pensando en cómo se construye, y construimos entendiendo por qué se diseñó así. Puedes contratarnos para el proceso completo o solo para la etapa que necesites.",
@@ -11,8 +11,8 @@
       "texto": "No cuando se entrega el plano. Medimos nuestro trabajo por lo que queda construido."
     },
     {
-      "titulo": "Un solo equipo, del diseño a la obra",
-      "texto": "En los proyectos que lo permiten, diseño, revisión, construcción y supervisión están en las mismas manos. Así se evitan errores, reprocesos y sobrecostos entre quien dibuja y quien construye."
+      "titulo": "Un equipo para cada etapa del proyecto",
+      "texto": "Diseñamos, revisamos, construimos y supervisamos. Puedes contratar una etapa o varias, y en cada proyecto dejamos claro el papel de cada parte: quien construye no supervisa su propia obra. Una mirada técnica desde el diseño reduce el riesgo de errores entre quien dibuja y quien construye."
     },
     {
       "titulo": "Obras hechas, no solo proyectadas",
@@ -61,7 +61,7 @@
   ],
   "trayectoria": {
     "eyebrow": "Trayectoria",
-    "titulo": "Obras reales, de principio a fin.",
+    "titulo": "Obras en las que hemos participado.",
     "texto": "Algunos de los proyectos en los que hemos participado, desde 2007, en Medellín y Sabaneta.",
     "enlace": "Ver todos los proyectos"
   },
@@ -80,7 +80,7 @@
       },
       {
         "titulo": "Construcción y supervisión",
-        "texto": "Ejecución de la obra, gerencia técnica y control en obra."
+        "texto": "Construimos y supervisamos obras, siempre como funciones separadas en cada proyecto."
       },
       {
         "titulo": "BIM y documentación técnica",
