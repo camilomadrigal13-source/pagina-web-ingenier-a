@@ -1,7 +1,7 @@
 # Mensajes automáticos (correo y WhatsApp)
 
 ## 1. Correo al cliente cuando envía el formulario
-Ya está en `integraciones/google-sheets.gs` (función `responder`). Se envía solo si el cliente dejó un correo, desde la cuenta de Google dueña de la hoja. El cliente ve ese remitente: cuando la firma tenga correo propio, se cambia.
+Está preparado en `integraciones/google-sheets.gs` (función `responder`), **apagado por defecto**: no se envía nada desde un correo personal. Se activa solo con la propiedad `RESPUESTA_AUTOMATICA` = `si`, y solo cuando el remitente sea un correo de la firma (cuenta propia o correo con dominio). Si el cliente no dejó correo, no se envía.
 
 Texto (se rellena con los datos del cliente):
 
@@ -21,7 +21,7 @@ Texto (se rellena con los datos del cliente):
 >
 > Cordialmente, Dimenza
 
-No promete plazos ni precios. Para activarlo: pegar el nuevo `google-sheets.gs` en Apps Script, **Implementar → Administrar implementaciones → Editar → Nueva versión** y autorizar el permiso de correo. Propiedades opcionales del script: `NOMBRE_FIRMA`, `WHATSAPP`, `SITIO_URL` (activa el enlace a la política) y `RESPUESTA_AUTOMATICA=no` para apagarla. Límite: la cuenta gratuita de Google permite unos 100 correos al día (aviso interno + respuesta = 2 por solicitud).
+No promete plazos ni precios. Para activarlo: pegar el nuevo `google-sheets.gs` en Apps Script, **Implementar → Administrar implementaciones → Editar → Nueva versión** y autorizar el permiso de correo. Propiedades opcionales del script: `NOMBRE_FIRMA`, `WHATSAPP`, `SITIO_URL` (activa el enlace a la política) y `RESPUESTA_AUTOMATICA` (`si` para encenderla). Límite: la cuenta gratuita de Google permite unos 100 correos al día (aviso interno + respuesta = 2 por solicitud).
 
 ## 2. WhatsApp (aplicación WhatsApp Business, gratis)
 El formulario no puede responder por WhatsApp por sí solo: eso exige la API oficial de Meta, que pide empresa verificada. Mientras tanto se usan los mensajes automáticos de la app WhatsApp Business (Herramientas para la empresa):

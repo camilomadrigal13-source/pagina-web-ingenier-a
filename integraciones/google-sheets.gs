@@ -62,13 +62,13 @@ function avisar(f) {
 /**
  * Respuesta automática al cliente: confirma que recibimos la solicitud. Solo se envía si el cliente dejó un correo.
  * Propiedades de script opcionales: NOMBRE_FIRMA (por defecto "Dimenza"), WHATSAPP (solo dígitos, por defecto el del sitio),
- * SITIO_URL (para enlazar la política de datos) y RESPUESTA_AUTOMATICA = "no" para apagarla.
- * Sale desde la cuenta de Google dueña del script: cuando haya correo propio de la firma, se cambia ahí.
+ * SITIO_URL (para enlazar la política de datos). APAGADA POR DEFECTO: solo se envía si la propiedad RESPUESTA_AUTOMATICA vale "si".
+ * Sale desde la cuenta de Google dueña del script: no activarla hasta que esa cuenta sea una de la firma (no una personal).
  */
 function responder(f) {
   try {
     var p = PropertiesService.getScriptProperties();
-    if (String(p.getProperty("RESPUESTA_AUTOMATICA") || "").toLowerCase() === "no") return;
+    if (String(p.getProperty("RESPUESTA_AUTOMATICA") || "").toLowerCase() !== "si") return; // apagada por defecto
     var correo = String(f.correo || "").trim();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) return;
     var firma = p.getProperty("NOMBRE_FIRMA") || "Dimenza";
