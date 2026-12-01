@@ -16,9 +16,11 @@ export function guia(c, G, g, servicios) {
   const otras = G.guias.filter((x) => x.slug !== g.slug);
   return `${cabecera("Guía", g.titulo, g.lead, [{ nombre: "Inicio", ruta: "/" }, { nombre: "Servicios", ruta: "/servicios/" }, { nombre: g.corto }])}
 <section class="sec sec-top"><div class="wrap prosa">
+${G.hub && g.slug !== G.hub ? `<p class="nota-sm ver-tambien">Ver también: <a href="/${esc(G.hub)}/">${esc(G.guias.find((x) => x.slug === G.hub).corto)}</a>, la guía general.</p>` : ""}
 ${g.resumen ? `<aside class="resumen-g"><p class="mono">En resumen</p><p>${esc(g.resumen)}</p></aside>` : ""}
 ${g.secciones.map((s) => `<h2 class="h3">${esc(s.h)}</h2>
 ${s.p ? `<p>${esc(s.p)}</p>` : ""}
+${s.enlaces ? `<ul class="temas">${s.enlaces.map((e) => `<li><a href="/${esc(e.slug)}/"><span class="temas-t">${esc(e.t)}</span><span class="temas-d">${esc(e.p)}</span><span aria-hidden="true">→</span></a></li>`).join("")}</ul>` : ""}
 ${s.lista ? `<ul class="lista">${s.lista.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
 ${s.pasos ? `<ol class="pasos-g">${s.pasos.map((x, i) => `<li><span class="mono">${i + 1}</span><div><strong>${esc(x.t)}</strong><p>${esc(x.p)}</p></div></li>`).join("")}</ol>` : ""}`).join("\n")}
 <h2 class="h3">Preguntas frecuentes</h2>

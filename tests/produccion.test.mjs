@@ -120,3 +120,13 @@ test("términos de uso y Turnstile solo donde hay formulario", () => {
   assert.ok(!leer("cotizador/index.html").includes("promociones de temporada"));
   assert.ok(leer("privacidad/index.html").includes("Telegram"));
 });
+
+test("hub «Ingeniero estructural»: enlaza a las demás guías y ellas a él", () => {
+  compilar({ SITE_PROTOTYPE: "0", SITE_URL: "https://ejemplo.co", SITE_WHATSAPP: "573001112233" });
+  const hub = leer("ingeniero-estructural-medellin/index.html");
+  for (const s of ["diseno-estructural-medellin", "revision-estructural-licencia-construccion", "reforzamiento-estructural-medellin", "vulnerabilidad-sismica-nsr-10", "evaluacion-estructural-propiedad-horizontal", "diseno-hoteles-apartahoteles-medellin"]) {
+    assert.ok(hub.includes(`href="/${s}/"`), "hub → " + s);
+    assert.ok(leer(`${s}/index.html`).includes('href="/ingeniero-estructural-medellin/"'), s + " → hub");
+  }
+  assert.ok(!hub.includes("Ver también"));
+});

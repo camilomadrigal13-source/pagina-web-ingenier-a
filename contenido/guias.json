@@ -560,6 +560,41 @@
           ]
         },
         {
+          "h": "¿Qué necesitas?",
+          "enlaces": [
+            {
+              "t": "Voy a construir o ampliar",
+              "p": "Diseño estructural y arquitectónico de edificaciones nuevas.",
+              "slug": "diseno-estructural-medellin"
+            },
+            {
+              "t": "Ya tengo un diseño y necesito revisarlo o tramitarlo",
+              "p": "Revisión de diseños y documentos para la licencia de construcción.",
+              "slug": "revision-estructural-licencia-construccion"
+            },
+            {
+              "t": "Tengo una edificación y dudo de su estado",
+              "p": "Evaluación y reforzamiento de estructuras existentes.",
+              "slug": "reforzamiento-estructural-medellin"
+            },
+            {
+              "t": "Quiero saber qué tan segura es frente a un sismo",
+              "p": "Estudio de vulnerabilidad sísmica según la NSR-10.",
+              "slug": "vulnerabilidad-sismica-nsr-10"
+            },
+            {
+              "t": "Administro un edificio en propiedad horizontal",
+              "p": "Evaluación estructural para copropiedades.",
+              "slug": "evaluacion-estructural-propiedad-horizontal"
+            },
+            {
+              "t": "Voy a desarrollar un hotel o apartahotel",
+              "p": "Diseño arquitectónico y coordinación con la estructura.",
+              "slug": "diseno-hoteles-apartahoteles-medellin"
+            }
+          ]
+        },
+        {
           "h": "Cuándo lo necesitas",
           "lista": [
             "Vas a construir, ampliar o subir pisos.",
@@ -615,5 +650,6 @@
       ]
     }
   ],
-  "actualizado": "noviembre de 2026"
+  "actualizado": "noviembre de 2026",
+  "hub": "ingeniero-estructural-medellin"
 }

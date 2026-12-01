@@ -443,3 +443,5 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--tec);outline-off
 .resumen[hidden],#res-info[hidden]{display:none}
 
 .vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.ver-tambien{margin:0 0 18px}.prosa .temas{margin:12px 0 26px}
