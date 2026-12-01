@@ -32,6 +32,7 @@ function doPost(e) {
     destino.setNumberFormat("@");
     destino.setValues([fila]);
     avisar(f);
+    responder(f);
     return salida({ ok: true });
   } catch (err) {
     return salida({ ok: false });
@@ -56,6 +57,40 @@ function avisar(f) {
       replyTo: f.correo || para
     });
   } catch (err) { /* el aviso es un extra: nunca debe impedir que se guarde la solicitud */ }
+}
+
+/**
+ * Respuesta automática al cliente: confirma que recibimos la solicitud. Solo se envía si el cliente dejó un correo.
+ * Propiedades de script opcionales: NOMBRE_FIRMA (por defecto "Dimenza"), WHATSAPP (solo dígitos, por defecto el del sitio),
+ * SITIO_URL (para enlazar la política de datos) y RESPUESTA_AUTOMATICA = "no" para apagarla.
+ * Sale desde la cuenta de Google dueña del script: cuando haya correo propio de la firma, se cambia ahí.
+ */
+function responder(f) {
+  try {
+    var p = PropertiesService.getScriptProperties();
+    if (String(p.getProperty("RESPUESTA_AUTOMATICA") || "").toLowerCase() === "no") return;
+    var correo = String(f.correo || "").trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) return;
+    var firma = p.getProperty("NOMBRE_FIRMA") || "Dimenza";
+    var wa = (p.getProperty("WHATSAPP") || "573053230545").replace(/\D/g, "");
+    var sitio = p.getProperty("SITIO_URL");
+    var nombre = String(f.nombre || "").replace(/[\r\n]+/g, " ").slice(0, 80);
+    var mensaje = String(f.mensaje || "").slice(0, 500);
+    var resumen = [];
+    if (f.servicio || f.servicios) resumen.push("Servicios: " + (f.servicio || f.servicios));
+    if (f.ubicacion) resumen.push("Ubicación: " + f.ubicacion);
+    if (mensaje) resumen.push("Tu mensaje: " + mensaje);
+    var cuerpo = ["Hola" + (nombre ? ", " + nombre : "") + ":", "",
+      "Recibimos tu solicitud y ya la tiene el equipo de " + firma + ". Nos comunicaremos contigo en el menor tiempo posible" +
+        (f.contacto_preferido ? ", por el medio que indicaste (" + f.contacto_preferido + ")." : "."), "",
+      "Esto fue lo que nos enviaste:"].concat(resumen.map(function (l) { return "• " + l; })).concat(["",
+      "Mientras tanto, si tienes planos, fotos o documentos del proyecto, puedes responder a este correo y adjuntarlos.", "",
+      "Si es urgente, escríbenos por WhatsApp: https://wa.me/" + wa, "",
+      "Este es un mensaje automático. Usamos tus datos solo para responder tu solicitud" + (sitio ? ", según nuestra política de tratamiento de datos: " + sitio.replace(/\/$/, "") + "/privacidad/" : ".") +
+        " Si no enviaste esta solicitud, ignora este correo.", "",
+      "Cordialmente,", firma]);
+    MailApp.sendEmail({ to: correo, subject: "Recibimos tu solicitud | " + firma, body: cuerpo.join("\n"), name: firma });
+  } catch (err) { /* es un extra: nunca debe impedir que se guarde la solicitud */ }
 }
 
 function salida(obj) {
