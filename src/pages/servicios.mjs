@@ -22,8 +22,7 @@ ${cta(c, "¿No sabes por dónde empezar?", "Cuéntanos tu situación y te decimo
 export function unidad(c, s, u) {
   const otras = s.unidades.filter((x) => x.id !== u.id);
   const dibujo = u.id === "D" ? `<div class="u-dib">${expediente()}</div>` : "";
-  return `${cabecera(`Unidad ${u.id}`, u.nombre, u.resumen)}
-<div class="wrap">${migaHtml([{ nombre: "Inicio", ruta: "/" }, { nombre: "Servicios", ruta: "/servicios/" }, { nombre: u.corto }])}</div>
+  return `${cabecera(`Unidad ${u.id}`, u.nombre, u.resumen, [{ nombre: "Inicio", ruta: "/" }, { nombre: "Servicios", ruta: "/servicios/" }, { nombre: u.corto }])}
 <section class="sec sec-top"><div class="wrap u-intro"><p class="lead">${esc(u.intro)}</p>${dibujo}</div></section>
 <section class="sec sec-top"><div class="wrap">
 ${u.bloques.map((b, i) => `<article class="bloque" id="${esc(b.nombre.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""))}">
@@ -34,10 +33,10 @@ ${u.bloques.map((b, i) => `<article class="bloque" id="${esc(b.nombre.toLowerCas
     <div><h3 class="mini">Entregables</h3><ul class="lista">${b.entregables.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
     <div><h3 class="mini">Es apropiado para</h3><ul class="lista">${b.para.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
     ${b.nota ? `<p class="nota-sm bloque-nota">${esc(b.nota)}</p>` : ""}
-    <div class="bloque-acc"><a class="btn btn-sm" href="/cotizador/?u=${u.id}&amp;s=${encodeURIComponent(b.nombre)}">Pedir propuesta</a>${b.enlace_tecnologia ? `<a class="enlace" href="/tecnologia/">Ver nuestra tecnología de detallamiento</a>` : ""}</div>
+    <div class="bloque-acc"><a class="btn btn-sm" href="/cotizador/?u=${u.id}&amp;s=${encodeURIComponent(b.nombre)}">Solicitar cotización</a>${b.enlace_tecnologia ? `<a class="enlace" href="/tecnologia/">Ver nuestra tecnología de detallamiento</a>` : ""}</div>
   </div>
 </article>`).join("")}
-${u.nota ? `<aside class="aviso" role="note"><p class="mono aviso-t">Importante</p><p>${esc(u.nota)}</p></aside>` : ""}
+${u.nota ? `<aside class="aviso" role="note"><p class="mono aviso-t">Alcance</p><p>${esc(u.nota)}</p></aside>` : ""}
 </div></section>
 <section class="sec sec-alt"><div class="wrap"><h2 class="h3">Otras unidades</h2>
 <ul class="otras">${otras.map((o) => `<li><a href="/servicios/${o.slug}/"><span class="mono">${o.id}</span> ${esc(o.nombre)}</a></li>`).join("")}</ul></div></section>

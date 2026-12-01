@@ -157,8 +157,7 @@ export function proyecto(c, x, pr) {
   const nom = Object.fromEntries(pr.categorias.map((k) => [k.id, k.nombre]));
   const otros = pr.proyectos.filter((y) => !y.ilustrativo && y.id !== x.id);
   const wa = waLink(c, waProyecto(x));
-  return `${cabecera(x.categorias.map((k) => nom[k]).join(" · "), x.nombre, x.ubicacion)}
-<div class="wrap">${migaHtml([{ nombre: "Inicio", ruta: "/" }, { nombre: "Proyectos", ruta: "/proyectos/" }, { nombre: x.nombre }])}</div>
+  return `${cabecera(x.categorias.map((k) => nom[k]).join(" · "), x.nombre, x.ubicacion, [{ nombre: "Inicio", ruta: "/" }, { nombre: "Proyectos", ruta: "/proyectos/" }, { nombre: x.nombre }])}
 <section class="sec sec-top"><div class="wrap prosa-ancha">
   <p class="lead">${esc(x.descripcion)}</p>
   <dl class="modal-d"><div><dt>Alcance</dt><dd>${x.alcance.map(esc).join(" · ")}</dd></div><div><dt>Resultado</dt><dd>${esc(x.resultados || "")}</dd></div></dl>

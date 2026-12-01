@@ -1,37 +1,35 @@
 {
   "intro": {
     "titulo": "Cuatro unidades. Un solo equipo.",
-    "texto": "Podemos acompañar un proyecto completo, desde la idea hasta la entrega y su documentación, o encargarnos de un servicio específico. Cada servicio se contrata por separado, y cuando se combinan trabajan sobre la misma información."
+    "texto": "Podemos acompañar un proyecto completo, desde la concepción de la idea hasta la entrega material y su documentación. Un proyecto reúne cuatro frentes: el diseño (ingeniería civil y arquitectura), la documentación técnica y BIM, la construcción y gestión, y la gestión documental. Atendemos los cuatro, y cada servicio se contrata por separado."
   },
   "unidades": [
     {
       "id": "A",
       "slug": "ingenieria-arquitectura",
-      "nombre": "Ingeniería civil, estructural y arquitectura",
-      "corto": "Ingeniería y arquitectura",
-      "resumen": "Diseño de estructuras y edificaciones nuevas, y evaluación y reforzamiento de las existentes.",
+      "nombre": "Ingeniería civil y arquitectura",
+      "corto": "Ingeniería civil y arquitectura",
+      "resumen": "Diseño de estructuras y edificaciones nuevas; evaluación y reforzamiento de las existentes.",
       "seo": {
         "titulo": "Ingeniería civil y arquitectura en Medellín",
         "descripcion": "Diseño estructural y arquitectónico, revisión de diseños, vulnerabilidad sísmica y reforzamiento de edificaciones en Medellín y Antioquia."
       },
-      "intro": "Diseñamos y evaluamos estructuras y edificaciones con un criterio común: que lo que se dibuja se pueda construir, revisar y mantener. Usamos como referencia técnica la NSR-10 y, cuando el proyecto lo requiere, otras normas internacionales.",
-      "nota": "Estudios de suelos, topografía y otros estudios especializados los gestionamos con profesionales o empresas aliadas cuando el proyecto los necesita. No los presentamos como capacidad propia.",
+      "intro": "Diseñamos y evaluamos estructuras con un criterio técnico: que lo que se dibuja se pueda construir, revisar y mantener. Usamos como referencia técnica el Reglamento Colombiano de Construcción Sismo Resistente (NSR-10) y, cuando el proyecto lo requiere, normas internacionales reconocidas (por ejemplo, ACI 318).",
+      "nota": "Los estudios de suelos, la topografía y otros estudios especializados los realizan profesionales o empresas aliadas, que podemos sugerir. Los contrata el cliente directamente y cada profesional o empresa responde por su propio estudio. Nosotros los integramos al diseño.",
       "bloques": [
         {
-          "nombre": "Diseño estructural y cimentaciones",
+          "nombre": "Diseño estructural",
           "incluye": [
-            "Diseño estructural",
-            "Ingeniería civil",
-            "Cimentaciones",
+            "Edificaciones",
+            "Cimentación",
             "Muros de contención"
           ],
-          "ofrecemos": "Diseño de la estructura de edificaciones y obras civiles: sistema estructural, análisis, dimensionamiento, cimentación y contención de tierras.",
-          "problema": "Una estructura bien concebida desde el anteproyecto evita sobrecostos, rediseños y problemas de obra.",
+          "ofrecemos": "Diseño de la estructura de edificaciones y obras civiles: sistema estructural, análisis, dimensionamiento, cimentación y contención de tierras. El diseño de la cimentación parte de un estudio de suelos, que se contrata aparte.",
+          "problema": "Una estructura bien concebida desde el anteproyecto reduce el riesgo de sobrecostos, rediseños y problemas de obra.",
           "entregables": [
             "Memoria de cálculo",
             "Planos estructurales",
-            "Detalles de refuerzo",
-            "Cantidades de materiales principales"
+            "Detalles del acero de refuerzo"
           ],
           "para": [
             "Propietarios y desarrolladores",
@@ -70,8 +68,8 @@
             "Estudios de vulnerabilidad sísmica",
             "Reforzamiento estructural"
           ],
-          "ofrecemos": "Revisión de edificaciones existentes: qué tienen, cómo se comportan, qué les pasó y qué hacer. Si hace falta intervenir, diseñamos el reforzamiento.",
-          "problema": "Fisuras, cambios de uso, ampliaciones o dudas sobre la seguridad de una edificación que necesitan un criterio técnico claro.",
+          "ofrecemos": "Revisión de edificaciones existentes para establecer su estado, su comportamiento y las causas de sus daños, y definir qué hacer. Si hace falta intervenir, diseñamos el reforzamiento.",
+          "problema": "Fisuras, cambios de uso, ampliaciones o dudas sobre la seguridad de una edificación que requieren un criterio técnico claro.",
           "entregables": [
             "Informe de diagnóstico",
             "Recomendaciones priorizadas",
@@ -93,15 +91,15 @@
             "Detalles constructivos"
           ],
           "ofrecemos": "Desarrollo del proyecto arquitectónico, desde el estudio de la necesidad y el lote hasta los planos y detalles para construir.",
-          "problema": "Convertir una necesidad, un presupuesto y un lote en un proyecto claro, coordinado con su estructura desde el inicio.",
+          "problema": "Convierte una necesidad, un presupuesto y un lote en un proyecto claro, coordinado con su estructura desde el inicio.",
           "entregables": [
             "Anteproyecto",
             "Planos arquitectónicos",
             "Detalles constructivos",
-            "Documentos para trámite cuando aplique"
+            "Planos y documentos para la solicitud de licencia, cuando aplique"
           ],
           "para": [
-            "Particulares",
+            "Propietarios",
             "Desarrolladores",
             "Empresas con sedes o adecuaciones"
           ]
@@ -112,8 +110,8 @@
             "Coordinación interdisciplinaria",
             "Acompañamiento técnico"
           ],
-          "ofrecemos": "Alguien que mantiene alineadas arquitectura, estructura, instalaciones y obra, y que responde dudas técnicas durante el proyecto.",
-          "problema": "Los problemas más caros aparecen cuando las disciplinas trabajan sin hablarse.",
+          "ofrecemos": "Coordinación entre arquitectura, estructura, instalaciones y obra, con respuesta a las dudas técnicas durante el proyecto.",
+          "problema": "Los problemas más costosos aparecen cuando las disciplinas trabajan sin coordinación entre sí.",
           "entregables": [
             "Revisión de compatibilidad entre planos",
             "Actas y listas de observaciones",
@@ -123,7 +121,8 @@
             "Equipos de diseño",
             "Constructoras",
             "Propietarios que contratan por separado"
-          ]
+          ],
+          "nota": "El acompañamiento técnico incluye la coordinación entre disciplinas y la respuesta a consultas técnicas durante el proyecto. No incluye supervisión técnica ni interventoría de obra, que son servicios distintos y se contratan por separado."
         }
       ]
     },
@@ -176,7 +175,7 @@
             "Listados de planos"
           ],
           "para": [
-            "Particulares",
+            "Propietarios",
             "Constructoras",
             "Talleres y contratistas",
             "Profesionales independientes"
@@ -255,7 +254,7 @@
             "Planos de lo construido cuando aplique"
           ],
           "para": [
-            "Particulares",
+            "Propietarios",
             "Empresas",
             "Propiedades horizontales"
           ]
@@ -297,7 +296,7 @@
             "Listado de insumos"
           ],
           "para": [
-            "Particulares",
+            "Propietarios",
             "Constructoras",
             "Entidades que contratan obra"
           ]

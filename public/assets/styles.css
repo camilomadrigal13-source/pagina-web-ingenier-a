@@ -168,7 +168,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .cab-tec .lead,.cab-tec .eyebrow{color:color-mix(in srgb,var(--sobre-banda) 78%,transparent)}
 .cab-tec .contexto{margin-top:22px;max-width:62ch;color:color-mix(in srgb,var(--sobre-banda) 70%,transparent);border-left:2px solid var(--arena);padding-left:16px}
 .cab-tec .h1{margin-bottom:18px}
-.miga{padding-block:18px 0;font:400 .78rem var(--f-mono);color:var(--suave)}
+.miga{padding-block:0 18px;font:400 .9rem var(--f-mono);color:var(--suave)}
+.miga a{text-decoration:underline;text-underline-offset:3px}
+.cab-tec .miga{color:color-mix(in srgb,var(--sobre-banda) 78%,transparent)}
 .miga ol{display:flex;flex-wrap:wrap;gap:6px}
 .miga li+li::before{content:"/";margin-right:6px;color:var(--tenue)}
 

@@ -49,7 +49,7 @@ function emitir(ruta, opts, archivo) {
 
 emitir("/", { titulo: H.seo.titulo, descripcion: H.seo.descripcion, cuerpo: home(c, H, S, G, PR), home: true, bodyClass: "pg-home" });
 emitir("/nosotros/", { titulo: N.seo.titulo, descripcion: N.seo.descripcion, cuerpo: nosotros(c, N, PR), migas: [{ nombre: "Nosotros", ruta: "/nosotros/" }] });
-emitir("/servicios/", { titulo: "Servicios de ingeniería, arquitectura y construcción", descripcion: "Ingeniería y arquitectura, BIM, construcción y gestión de proyectos, y gestión documental. Contrata cada servicio por separado o todos juntos.", cuerpo: indice(c, S, G), migas: [{ nombre: "Servicios", ruta: "/servicios/" }] });
+emitir("/servicios/", { titulo: "Servicios de ingeniería, arquitectura y construcción", descripcion: "Ingeniería civil y arquitectura, BIM, construcción y gestión de proyectos, y gestión documental. Contrata cada servicio por separado o todos juntos.", cuerpo: indice(c, S, G), migas: [{ nombre: "Servicios", ruta: "/servicios/" }] });
 for (const u of unidades) {
   emitir(`/servicios/${u.slug}/`, {
     titulo: u.seo.titulo, descripcion: u.seo.descripcion, cuerpo: unidad(c, S, u), bodyClass: `u-pg u-${u.id}`, waTexto: `Hola, me interesa el servicio de ${u.corto.toLowerCase()}.`,

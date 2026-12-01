@@ -2,8 +2,8 @@
 import { esc, existe } from "../lib.mjs";
 import { trama } from "../svg.mjs";
 
-export const cabecera = (eyebrow, titulo, texto = "") => `<section class="cab"><div class="wrap cab-in">
-  <div class="cab-txt"><p class="eyebrow">${esc(eyebrow)}</p><h1 class="h1">${esc(titulo)}</h1>${texto ? `<p class="lead">${esc(texto)}</p>` : ""}</div>
+export const cabecera = (eyebrow, titulo, texto = "", miga = null) => `<section class="cab"><div class="wrap cab-in">
+  <div class="cab-txt">${miga ? migaHtml(miga) : ""}<p class="eyebrow">${esc(eyebrow)}</p><h1 class="h1">${esc(titulo)}</h1>${texto ? `<p class="lead">${esc(texto)}</p>` : ""}</div>
   ${trama()}
 </div></section>`;
 

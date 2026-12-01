@@ -25,7 +25,7 @@ const simularCanales = ({ resend = true, hoja = true, wa = true }) => {
     return { ok: wa, status: wa ? 200 : 500, json: async () => ({}) };
   };
 };
-const completo = { ...valido, origen: "cotizar", servicios: ["A: Diseño estructural y cimentaciones", "A: Revisión de diseños estructurales"], tipo_proyecto: "Vivienda multifamiliar o edificio", ubicacion: "Sabaneta", area_m2: "1200", nivel: "Tengo diseños", telefono: "300 111 2233", estimacion: "Cotización preliminar: $60.600.000 – $89.100.000" };
+const completo = { ...valido, origen: "cotizar", servicios: ["A: Diseño estructural", "A: Revisión de diseños estructurales"], tipo_proyecto: "Vivienda multifamiliar o edificio", ubicacion: "Sabaneta", area_m2: "1200", nivel: "Tengo diseños", telefono: "300 111 2233", estimacion: "Cotización preliminar: $60.600.000 – $89.100.000" };
 let llamadas;
 const simular = (ok = true) => { llamadas = []; globalThis.fetch = async (u, o) => { llamadas.push({ u, o }); return { ok, status: ok ? 200 : 500 }; }; };
 

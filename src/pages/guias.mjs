@@ -14,8 +14,7 @@ export function guia(c, G, g, servicios) {
   const wt = `Hola, vi su guía sobre ${g.corto.toLowerCase()} y quiero que revisen mi caso.`;
   const u = servicios.find((s) => s.id === g.unidad);
   const otras = G.guias.filter((x) => x.slug !== g.slug);
-  return `${cabecera("Guía", g.titulo, g.lead)}
-<div class="wrap">${migaHtml([{ nombre: "Inicio", ruta: "/" }, { nombre: "Servicios", ruta: "/servicios/" }, { nombre: g.corto }])}</div>
+  return `${cabecera("Guía", g.titulo, g.lead, [{ nombre: "Inicio", ruta: "/" }, { nombre: "Servicios", ruta: "/servicios/" }, { nombre: g.corto }])}
 <section class="sec sec-top"><div class="wrap prosa">
 ${g.resumen ? `<aside class="resumen-g"><p class="mono">En resumen</p><p>${esc(g.resumen)}</p></aside>` : ""}
 ${g.secciones.map((s) => `<h2 class="h3">${esc(s.h)}</h2>

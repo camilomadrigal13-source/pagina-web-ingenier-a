@@ -7,9 +7,8 @@ export function tecnologia(c, t) {
   // En producción, los espacios para capturas solo aparecen si ya hay imágenes reales.
   const conImg = t.demos.some((d) => d.imagen);
   return `<section class="cab cab-tec"><div class="wrap">
-  <p class="eyebrow">${esc(t.eyebrow)}</p><h1 class="h1">${esc(t.titulo)}</h1><p class="lead">${esc(t.subtitulo)}</p>
+  ${migaHtml([{ nombre: "Inicio", ruta: "/" }, { nombre: "Tecnología" }])}<p class="eyebrow">${esc(t.eyebrow)}</p><h1 class="h1">${esc(t.titulo)}</h1><p class="lead">${esc(t.subtitulo)}</p>
   <p class="contexto">${esc(t.contexto)}</p></div></section>
-<div class="wrap">${migaHtml([{ nombre: "Inicio", ruta: "/" }, { nombre: "Tecnología" }])}</div>
 
 <section class="sec sec-top"><div class="wrap">
   <div class="sec-cab"><h2 class="h2">${esc(t.flujo_titulo)}</h2></div>
